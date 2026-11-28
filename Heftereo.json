@@ -8,6 +8,7 @@
     },
     "background": {
         "url": "https:\/\/raw.githubusercontent.com\/Altomon\/aliu\/main\/Heftereo.jpg"
+        "overlay_alpha": 192
     },
     "simple_colors": {
         "background": -14671840,
